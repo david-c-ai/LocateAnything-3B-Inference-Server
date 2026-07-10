@@ -1,5 +1,7 @@
 # LocateAnything-3B Inference Server
 
+English | **[中文](./README.md)**
+
 A FastAPI inference server for NVIDIA's **LocateAnything-3B** vision-language model. Supports object detection, visual grounding, scene text detection, GUI element localization, and more. Provides an **OpenAI-compatible API** that works seamlessly with tools like Midscene.
 
 ---
