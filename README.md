@@ -23,6 +23,13 @@
 
 LocateAnything-3B 是一个多模态视觉语言模型，能够理解图像内容并根据自然语言描述定位图中的目标对象。模型输出特殊标签（如 `<box>`）来表示目标的空间位置，支持归一化坐标（0–1000）。
 
+### 模型下载
+
+| 平台 | 地址 |
+|------|------|
+| ModelScope（国内推荐） | https://modelscope.cn/models/nvidia/LocateAnything-3B |
+| HuggingFace | https://huggingface.co/nvidia/LocateAnything-3B |
+
 ---
 
 ## 快速开始

@@ -23,6 +23,13 @@ A FastAPI inference server for NVIDIA's **LocateAnything-3B** vision-language mo
 
 LocateAnything-3B is a multimodal vision-language model capable of understanding image content and locating target objects based on natural language descriptions. The model outputs special tags (e.g., `<box>`) to represent spatial positions using normalized coordinates (0–1000).
 
+### Model Download
+
+| Platform | URL |
+|----------|-----|
+| HuggingFace | https://huggingface.co/nvidia/LocateAnything-3B |
+| ModelScope (China) | https://modelscope.cn/models/nvidia/LocateAnything-3B |
+
 ---
 
 ## Quick Start
