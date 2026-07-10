@@ -25,10 +25,7 @@ LocateAnything-3B 是一个多模态视觉语言模型，能够理解图像内�
 
 ### 模型下载
 
-| 平台 | 地址 |
-|------|------|
-| ModelScope（国内推荐） | https://modelscope.cn/models/nvidia/LocateAnything-3B |
-| HuggingFace | https://huggingface.co/nvidia/LocateAnything-3B |
+📥 [ModelScope 下载](https://modelscope.cn/models/nv-community/LocateAnything-3B)
 
 ---
 

@@ -25,10 +25,7 @@ LocateAnything-3B is a multimodal vision-language model capable of understanding
 
 ### Model Download
 
-| Platform | URL |
-|----------|-----|
-| HuggingFace | https://huggingface.co/nvidia/LocateAnything-3B |
-| ModelScope (China) | https://modelscope.cn/models/nvidia/LocateAnything-3B |
+📥 [Download from HuggingFace](https://huggingface.co/nv-community/LocateAnything-3B)
 
 ---
 
